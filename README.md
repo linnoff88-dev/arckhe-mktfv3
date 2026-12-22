@@ -1,16 +1,21 @@
-[![arckhe-mktfv3 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mktfv3/guia/)
-
 # arckhe-mktfv3 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-mktfv3](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mktfv3/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-mktfv3/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-mktfv3/guia/](https://linnoff88-dev.github.io/arckhe-mktfv3/guia/)
 
-## Navegação
+## O que há neste repositório
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-mktfv3/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-mktfv3)
+- `guia`
+
+## Na mesma família (N10)
+
+Outros projetos do núcleo **N10** — Negócios / Marketing / Consultoria com IA:
+
+- [club-portal](https://linnoff88-dev.github.io/arckhe-club-portal/guia/)
+- [crie-seu-metodo](https://linnoff88-dev.github.io/arckhe-crie-seu-metodo/guia/)
+- [confere-credito](https://linnoff88-dev.github.io/arckhe-confere-credito/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-mktfv3](https://github.com/linnoff88-dev/arckhe-mktfv3)
+ARCKHÉ AI · [arckhe-mktfv3](https://github.com/linnoff88-dev/arckhe-mktfv3)
